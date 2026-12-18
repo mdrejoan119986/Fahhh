@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fahhhhhh.exe 😂</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            font-family: sans-serif;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        .box {
+            background: white;
+            color: black;
+            margin: 20px;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 0 25px cyan;
+        }
+
+        h1 {
+            color: #ff4081;
+            animation: bounce 1s infinite;
+        }
+
+        @keyframes bounce {
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        button {
+            background: #ff4081;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 30px;
+            font-size: 18px;
+            margin-top: 20px;
+        }
+
+        #message {
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 25px;
+            color: purple;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h1>Fahhhhhh 😂</h1>
+        <h2>System Alert 🚨</h2>
+        <p>Scanning Fahhhhhh's Brain...</p>
+        <h1>404 🤣</h1>
+        <p>Brain Not Found!</p>
+
+        <button onclick="funny()">Click Me 😂</button>
+
+        <div id="message">
+            Waiting for Fahhhhhh...
+        </div>
+    </div>
+
+    <script>
+        let jokes = [
+            "Fahhhhhh.exe has stopped working 🤣",
+            "Loading Brain... 0.001% 🧠",
+            "Error! Too much Attitude 😂",
+            "WiFi Connected, Brain Disconnected 📡",
+            "Warning! Fahhhhhh is too funny 🤣",
+            "Mission Failed Successfully 💀",
+            "System needs a Recharge 🔋"
+        ];
+
+        function funny() {
+            let random = Math.floor(
+                Math.random() * jokes.length
+            );
+
+            document.getElementById("message")
+            .innerHTML = jokes[random];
+        }
+    </script>
+
+</body>
+</html>
